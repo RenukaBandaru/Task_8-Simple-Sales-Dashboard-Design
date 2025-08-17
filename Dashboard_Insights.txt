@@ -1,0 +1,8 @@
+SALES PERFORMANCE DASHBOARD - INSIGHTS
+==================================================
+
+KEY INSIGHTS GENERATED:
+1. Regional Performance: East region leads with $816,737 (26.0% of revenue)
+2. Product Analysis: Technology dominates with $1.4M sales (45.5% share)
+3. Seasonal Trends: Q2 peak performance with $829,179 in sales
+4. Profitability: Office Supplies highest margin at 20.1%
